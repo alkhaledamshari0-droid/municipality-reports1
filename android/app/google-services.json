@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "259856923891",
+    "project_id": "baladiya-reports",
+    "storage_bucket": "baladiya-reports.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:259856923891:android:eab94e6398d312f7d38b86",
+        "android_client_info": {
+          "package_name": "com.example.omran"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAqu5rMflahMMdjce5LbEkaJUXJ4FQ4aEo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
